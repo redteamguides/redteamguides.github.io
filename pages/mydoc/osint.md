@@ -122,7 +122,7 @@ url:t.me cryptocurrency
 
 -   https://web.archive.org/web/20200801000000*/https://twitter.com/rezaduty/status/1319525151252201472
 
--   http://geosocialfootprint.com/
+-   https://geosocialfootprint.com/
 
 -   https://socialbearing.com/search/general/stevewoz
 
@@ -131,6 +131,7 @@ url:t.me cryptocurrency
 -   to:rezaduty
 
 -   geocode:1.289421,103.8625182,5km
+- https://github.com/Xquik-dev/x-twitter-scraper
 
 
 
